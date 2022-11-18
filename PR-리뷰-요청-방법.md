@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/55722186/202741263-71c2e7ad-bf87-4026-97bb-fc76dbe8a6d9.png)
 
 ### 5. fork repository 에서 pr 을 작성 합니다.
-- init repository: 개인 브랜치 ← fork repository: 개인 브랜치
+- `init repository: 개인 브랜치 ← fork repository: 개인 브랜치`
 - `Able to merge` 상태여야 합니다. `Can't automatically merge` 상태가 아니어야 합니다. (Conflict)
 - `Reviewers` 에 Hyuen-c 를 넣어주세요.
 
