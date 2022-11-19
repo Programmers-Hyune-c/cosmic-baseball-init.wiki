@@ -1,9 +1,9 @@
-### 1. 멘토에게 개인 브랜치를 생성 요청 합니다.
+## 1. 멘토에게 개인 브랜치를 생성 요청 합니다.
 ![image](https://user-images.githubusercontent.com/55722186/202741094-379fdff6-02cf-49ff-b204-7967b12e5539.png)
 
 <br>
 
-### 2. init repository 를 fork 합니다.
+## 2. init repository 를 fork 합니다.
 ![image](https://user-images.githubusercontent.com/55722186/202741146-f3ea3e92-6879-4dd2-bdd0-f6ad386b6bea.png)
 ---
 ![image](https://user-images.githubusercontent.com/55722186/202741175-40784157-83d8-4bf1-9b22-f04592451abe.png)
